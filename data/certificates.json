@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T12:19:49.952512Z",
+  "updated_at": "2026-12-08T13:46:26.081678Z",
   "certificates": [
     {
       "id": 1724764,
@@ -118,7 +118,7 @@
       "issued_at": "2026-07-07T05:01:18Z",
       "is_excellent": true,
       "pdf_url": "https://stepik.org/certificate/5d70c390f319ce2102ed933f345826b5b9cb7297.pdf",
-      "cover_url": "https://cdn.stepik.net/media/cache/images/courses/188242/cover_USIcM0W/2f668272f905568f4ae9c71ea241469b.png",
+      "cover_url": "https://cdn.stepik.net/media/cache/images/courses/188242/cover_6Oe8779/ca73d5ee109a16d6a0256c239045f087.png",
       "custom_label": "Сертификат Stepik"
     }
   ]
