@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:46:26.081678Z",
+  "updated_at": "2026-12-09T15:41:03.188383Z",
   "certificates": [
     {
       "id": 1724764,
@@ -88,7 +88,7 @@
       "issued_at": "2026-05-26T12:52:06Z",
       "is_excellent": true,
       "pdf_url": "https://stepik.org/certificate/f023fa76a19d5f420130bf0b8eca6c50ed9b80ca.pdf",
-      "cover_url": "https://cdn.stepik.net/media/cache/images/courses/245575/cover_FqrStzB/e7e9b0dce986365f6b7e222a7c939522.png",
+      "cover_url": "https://cdn.stepik.net/media/cache/images/courses/245575/cover_tsyX4mQ/d3bc3f75524032532613a9b7be3d10ba.png",
       "custom_label": "Сертификат Stepik"
     },
     {
@@ -98,7 +98,7 @@
       "issued_at": "2026-05-26T17:11:19Z",
       "is_excellent": true,
       "pdf_url": "https://stepik.org/certificate/8ae9d7a94f6e87c89f311074a8fad288643f7942.pdf",
-      "cover_url": "https://cdn.stepik.net/media/cache/images/courses/248274/cover_zJ2CH22/bd31aa8009e8d8dc9ed4d3f64837e90a.png",
+      "cover_url": "https://cdn.stepik.net/media/cache/images/courses/248274/cover_7bosopq/b2722cdc834d81623a89a6fce70683f6.png",
       "custom_label": "Сертификат Stepik"
     },
     {
@@ -108,7 +108,7 @@
       "issued_at": "2026-05-26T17:11:19Z",
       "is_excellent": true,
       "pdf_url": "https://stepik.org/certificate/8c255ab4ccbc40d939648fe61b1d8ce0c986a04f.pdf",
-      "cover_url": "https://cdn.stepik.net/media/cache/images/courses/250124/cover_TNNhsEJ/354bcbfe27c95406ba076c727e946ee4.png",
+      "cover_url": "https://cdn.stepik.net/media/cache/images/courses/250124/cover_V6etDMB/7d7db3c0ec41bf6d4d7e5e17bc6902f2.png",
       "custom_label": "Сертификат Stepik"
     },
     {
