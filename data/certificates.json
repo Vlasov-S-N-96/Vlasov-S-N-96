@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:20:00.882639Z",
+  "updated_at": "2026-12-24T09:36:20.668616Z",
   "certificates": [
     {
       "id": 1724764,
@@ -84,7 +84,7 @@
     {
       "id": 3261959,
       "course_id": 245575,
-      "course_title": "Тестирование ПО с нуля. Продвинутый курс тестировщика с ИИ",
+      "course_title": "Тестирование ПО с нуля. Продвинутый курс тестировщика/QA с ИИ",
       "issued_at": "2026-05-26T12:52:06Z",
       "is_excellent": true,
       "pdf_url": "https://stepik.org/certificate/f023fa76a19d5f420130bf0b8eca6c50ed9b80ca.pdf",
@@ -94,7 +94,7 @@
     {
       "id": 3262263,
       "course_id": 248274,
-      "course_title": "Тестирование ПО. Тренажеры для тестировщика с ИИ",
+      "course_title": "Тестирование ПО. Тренажеры для тестировщика/QA с ИИ",
       "issued_at": "2026-05-26T17:11:19Z",
       "is_excellent": true,
       "pdf_url": "https://stepik.org/certificate/8ae9d7a94f6e87c89f311074a8fad288643f7942.pdf",
