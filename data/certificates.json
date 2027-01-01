@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:57:04.019486Z",
+  "updated_at": "2027-01-01T10:27:05.817861Z",
   "certificates": [
     {
       "id": 1724764,
@@ -104,7 +104,7 @@
     {
       "id": 3262264,
       "course_id": 250124,
-      "course_title": "Тестирование ПО. Симулятор собеседования тестировщика/QA с ИИ",
+      "course_title": "Тестирование ПО. Симулятор собеседования тестировщика/QA",
       "issued_at": "2026-05-26T17:11:19Z",
       "is_excellent": true,
       "pdf_url": "https://stepik.org/certificate/8c255ab4ccbc40d939648fe61b1d8ce0c986a04f.pdf",
